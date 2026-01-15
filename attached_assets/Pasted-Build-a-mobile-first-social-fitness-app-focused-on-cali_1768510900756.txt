@@ -1,0 +1,111 @@
+Build a mobile-first social fitness app focused on calisthenics and street workouts.
+
+The goal of the app is to bring the calisthenics community together, promote a healthy lifestyle, and encourage working out in groups rather than alone.
+
+Core Concept
+
+This is not just a workout tracker. It is a social platform for calisthenics athletes, beginners and advanced, to:
+
+Discover nearby people to train with
+
+Organize and join group workouts
+
+Share progress, workouts, and motivation
+
+Build local and global calisthenics communities
+
+Target Users
+
+Beginners who want guidance and motivation
+
+Intermediate athletes looking for training partners
+
+Advanced athletes and coaches who want to organize sessions
+
+Core Features
+
+User Profiles
+
+Username, bio, experience level (Beginner / Intermediate / Advanced)
+
+Skills list (pull-ups, muscle-ups, handstands, etc.)
+
+Profile stats focused on consistency and participation, not vanity metrics
+
+Community Feed
+
+Posts with photos/videos of workouts
+
+Short text updates like “Training at the park at 6pm, join us”
+
+Likes, comments, and encouragement reactions
+
+Group Workouts & Events
+
+Create public or private workout events
+
+Location-based (parks, outdoor gyms)
+
+Time, difficulty level, and focus (strength, skills, endurance)
+
+RSVP and attendee list
+
+Discover / Map
+
+Map or list view to find:
+
+Nearby athletes
+
+Upcoming group workouts
+
+Popular calisthenics spots
+
+Healthy Lifestyle Focus
+
+Positive, inclusive tone (no body shaming)
+
+Encourage consistency, discipline, and community support
+
+Optional streaks for group workouts, not just solo training
+
+Design & UX
+
+Clean, modern, minimalist design
+
+Outdoor / urban fitness aesthetic
+
+Easy to use with very low friction to join workouts
+
+Emphasis on community over competition
+
+Tech Expectations
+
+Mobile app (iOS & Android)
+
+Scalable architecture
+
+Auth, profiles, feed, events, and basic notifications
+
+Clean, readable code that can be extended later
+
+Name & Branding
+
+Suggest a strong app name related to:
+
+Calisthenics
+
+Street workouts
+
+Community & movement
+
+Provide a short tagline
+
+Start by generating:
+
+App structure & screens
+
+Core data models
+
+Basic navigation flow
+
+A simple MVP implementation
